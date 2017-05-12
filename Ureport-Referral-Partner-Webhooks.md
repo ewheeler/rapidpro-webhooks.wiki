@@ -22,9 +22,9 @@ Please see image below for clarity.
 The data collected by these webhooks is accessible at http://webhooks.uniceflabs.org/admin
 
 
-### Validating the code
+### Validating the code during Ureport registration.
 
-In order to validate the code. You will need your flow to call the webhook at `http://webhooks.uniceflabs.org/api/v1/referral/refer` - This webhook will always add a `@extra.valid` variable to your flow if the code is valid and a `@extra.invalid` flow otherwise. 
+In order to validate the code. You will need your registration flow to call the webhook at `http://webhooks.uniceflabs.org/api/v1/referral/refer` - This webhook will always add a `@extra.valid` variable to your flow if the code is valid and a `@extra.invalid` flow otherwise. 
 
 You also should note that this webhook with look for a flow variable `@flow.refcode` - So please make sure that your flow has a ruleset labeled `refcode`
 
